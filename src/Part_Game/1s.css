@@ -1,0 +1,71 @@
+.partGame {
+  max-width: 900px;
+  margin: 40px auto;
+
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* 2 cột */
+  gap: 20px;
+
+  padding: 20px;
+}
+
+/* card level */
+.partGame > * {
+  background: #eeaeca;
+  background: radial-gradient(
+    circle,
+    rgba(238, 174, 202, 1) 0%,
+    rgba(148, 187, 233, 1) 47%
+  );
+  color: white;
+
+  padding: 45px;
+  border-radius: 14px;
+
+  text-align: center;
+
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+  transition: all 0.25s ease;
+}
+
+.partGame > *:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.4);
+}
+
+.timer button {
+  margin-top: 12px;
+  padding: 10px 20px;
+
+  border: none;
+  border-radius: 10px;
+
+  background: linear-gradient(135deg, #ff7a18, #ff3d00);
+  color: white;
+
+  font-size: 15px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+
+  cursor: pointer;
+
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3);
+
+  transition: all 0.25s ease;
+}
+.timer button:active {
+  transform: scale(0.95);
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.3);
+}
+
+.timer h2 {
+  font-size: 26px;
+  font-weight: 700;
+  color: #ce40af;
+
+  text-shadow:
+    0 0 6px rgba(255, 255, 255, 0.4),
+    0 3px 10px rgba(0, 0, 0, 0.6);
+  text-transform: uppercase;
+}
